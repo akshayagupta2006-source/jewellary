@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/monogram.svg">
+<title>Fine Jewellery in Chandigarh | Rajeev Jewellery House</title>
+<meta name="description" content="Gold, diamond, silver and lucky stones in Chandigarh since 1995.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rajeev Jewellery House">
+<meta property="og:description" content="Fine jewellery in Chandigarh since 1995.">
+<meta property="og:image" content="/store/hero.jpg">
+<link rel="preload" href="/store/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/store/italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/store/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url(/store/cormorant-garamond.woff2);font-weight:300 700;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url(/store/italic.woff2);font-style:italic;font-weight:300 700;font-display:swap}
+@font-face{font-family:'Plus Jakarta Sans';src:url(/store/plus-jakarta-sans.woff2);font-weight:200 800;font-display:swap}
+html.is-store,html.is-store body{background:#fcf8f1;color:#321f15}
+#welcome{position:fixed;inset:0;z-index:1000;background:radial-gradient(circle at 30% 35%,#fffbf3 0%,transparent 60%),linear-gradient(135deg,#fbf4e6 0%,#f5e8d4 100%);color:#442817;display:grid;place-content:center;text-align:center;font:36px 'Cormorant Garamond',serif;letter-spacing:.15em}
+#welcome small{font:10px Arial;letter-spacing:.27em;margin-top:6px}
+@media(prefers-reduced-motion:no-preference){#welcome{transition:opacity .35s ease-out}}
+</style>
+<script>
+if(!/^\/(option-[1-6]|concepts)\/?$/.test(location.pathname)){
+  document.documentElement.classList.add('is-store')
+}
+if(location.pathname==='/'){
+  const link=document.createElement('link')
+  link.rel='preload';link.as='image';link.type='image/webp'
+  if('imageSrcset' in link){
+    link.imageSrcset='/store/hero-600.webp 600w, /store/hero-1536.webp 1536w'
+    link.imageSizes='100vw'
+  } else {
+    link.href='/store/hero-1536.webp'
+  }
+  document.head.append(link)
+}
+</script>
+<script id="store-meta" type="application/ld+json">{"@context":"https://schema.org","@type":"JewelryStore","name":"Rajeev Jewellery House","foundingDate":"1995","telephone":"+919888338001","address":{"@type":"PostalAddress","streetAddress":"Shop No. 299, Sector 35-D","addressLocality":"Chandigarh","addressCountry":"IN"},"sameAs":["https://www.instagram.com/rajeev_jewellers35/"]}</script>
+  <script type="module" crossorigin src="/assets/index-DQ03jSqN.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CRwFZjhP.css">
+</head>
+<body>
+<div id="welcome" aria-hidden="true">RAJEEV<small>JEWELLERY HOUSE</small></div>
+<script>
+const cover=document.getElementById('welcome')
+try { if(location.pathname!=='/' || sessionStorage.getItem('rjSeen')) cover.remove() } catch { /* private browsing */ }
+setTimeout(()=>cover.remove(),3500)
+</script>
+<div id="root"></div>
+</body>
+</html>
+
